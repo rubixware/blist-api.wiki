@@ -1,3 +1,5 @@
+## Show
+
 **Route** 
 ```javascript 
 /companies/:id <- el ID de la company
