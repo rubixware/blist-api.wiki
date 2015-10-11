@@ -1,6 +1,6 @@
 **Route** 
 ```javascript 
-/companies/:id
+/companies/:id <- el ID de la company
 ```
 
 **Method**
