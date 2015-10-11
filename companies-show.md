@@ -27,19 +27,24 @@ Accept: application/vnd.blistapi.v1
   "company": {
     "id": 1,
     "email": "admin@example.com",
-    "name": "example express",
-    "description": "Example description",
-    "address_id": null,
-    "category": 1,
+    "name": "Examples express",
+    "description": "Examples express le vende, le ofrece, le viene manejando lo que viene siendo un contenido super epico, poco convencional, maravilloso",
+    "category_id": 2,
     "tags": [
       "Desarrollo de software",
-      "Venta de examples"
+      "Cabras a domicilio"
     ],
     "website": "http://example.com",
-    "facebook": "fb.com/example",
-    "twitter": "twitter.com/example",
-    "phone": "555-458-9631",
-    "contact_email": "contacto@example.com"
+    "facebook": "http://fb.com/example",
+    "twitter": "http://t.co/example",
+    "phone": "555-452-6398",
+    "contact_email": "contact@example.com",
+    "street": "Avenida Example",
+    "suburb": "Hacienda el example",
+    "city": "San example",
+    "region": "Nuevo exaple",
+    "latitude": "25.660569",
+    "longitude": "-100.420176"
   }
 }
 ```
