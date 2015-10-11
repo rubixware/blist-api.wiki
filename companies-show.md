@@ -31,6 +31,10 @@ Accept: application/vnd.blistapi.v1
     "description": "Example description",
     "address_id": null,
     "category": 1,
+    "tags": [
+      "Desarrollo de software",
+      "Venta de examples"
+    ],
     "website": "http://example.com",
     "facebook": "fb.com/example",
     "twitter": "twitter.com/example",
