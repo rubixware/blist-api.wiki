@@ -28,9 +28,13 @@ Accept: application/vnd.blistapi.v1
     {
     "id": 1,
     "email": "admin@example.com",
-    "name": null,
-    "description": null,
+    "name": "example name",
+    "description": "example desc",
     "address_id": null,
+    "tags": [
+      "Desarrollo de software",
+      "Venta de examples"
+    ],
     "category": "Start up",
     "website": "http://example.com",
     "facebook": "fb.com/example",
