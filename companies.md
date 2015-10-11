@@ -3,23 +3,23 @@
 /companies/:id
 ```
 
->**Method**
+**Method**
 ```ruby 
 GET
 ```
 
->**Headers**
+**Headers**
 ```ruby 
 Accept: application/json
 Accept: application/vnd.blistapi.v1
 ```
 
->**Request params**
+**Request params**
 ```ruby 
 { }
 ```  
 
->**Response Success** *Code*:  `200`
+**Response Success** *Code*:  `200`
 ```ruby
 {
   "id": 1,
@@ -33,7 +33,7 @@ Accept: application/vnd.blistapi.v1
   "address_id": null
 }
 ```
->**Response Error** *Code*:  `422`
+**Response Error** *Code*:  `422`
 ```ruby
 {
   "errors": [
