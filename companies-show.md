@@ -27,10 +27,10 @@ Accept: application/vnd.blistapi.v1
   "company": {
     "id": 1,
     "email": "admin@example.com",
-    "name": null,
-    "description": null,
+    "name": "example express",
+    "description": "Example description",
     "address_id": null,
-    "category": "Start up",
+    "category": 1,
     "website": "http://example.com",
     "facebook": "fb.com/example",
     "twitter": "twitter.com/example",
