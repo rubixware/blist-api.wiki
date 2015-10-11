@@ -24,8 +24,6 @@ Accept: application/vnd.blistapi.v1
 {
   "id": 1,
   "email": "admin@example.com",
-  "created_at": "2015-10-11T01:10:35.651Z",
-  "updated_at": "2015-10-11T01:10:35.651Z",
   "name": null,
   "description": null,
   "category_id": null,
