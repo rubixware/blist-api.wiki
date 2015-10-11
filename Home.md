@@ -1,3 +1,3 @@
 Welcome to the blist-api wiki!
 
-Companies (Empresas)
+[Companies](https://github.com/rubixware/blist-api/wiki/companies) (Empresas)
