@@ -26,11 +26,13 @@ Accept: application/vnd.blistapi.v1
 {
   "companies": [
     {
-      "id": 1,
+       "id": 1,
       "email": "admin@example.com",
-      "created_at": "2015-10-10T21:59:07.052Z",
-      "updated_at": "2015-10-10T21:59:22.879Z",
-      "auth_token": "f08190b766d44bcca37edfa1bb7a4784"
+      "name": null,
+      "description": null,
+      "category_id": null,
+      "contact_id": null,
+      "address_id": null
     }
   ]
 }
