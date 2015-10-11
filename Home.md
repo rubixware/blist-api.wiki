@@ -5,3 +5,5 @@ Welcome to the blist-api wiki!
 [Companies](https://github.com/rubixware/blist-api/wiki/companies) (Empresas)
 
 [Categories](https://github.com/rubixware/blist-api/wiki/categories) (Categorias)
+
+[Tags](https://github.com/rubixware/blist-api/wiki/tags) (Tags)
